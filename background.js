@@ -4,11 +4,11 @@ chrome.contextMenus.create({
   contexts: ["link"],
 });
 
-chrome.contextMenus.create({
-  id: "openInProxySite",
-  title: "Open in ProxySite",
-  contexts: ["link"],
-});
+// chrome.contextMenus.create({
+//   id: "openInProxySite",
+//   title: "Open in ProxySite",
+//   contexts: ["link"],
+// });
 
 chrome.contextMenus.onClicked.addListener(function (info, tab) {
   switch (info.menuItemId) {
